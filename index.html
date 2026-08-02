@@ -1,189 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talent Hunt Software Solution | THSS</title>
+  <!-- Stylesheets -->
   <link rel="stylesheet" href="common-style.css">
-  <title>Talenthuntsoftwaresolution</title>
   <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-
 <body>
-  <!-- <div class="preloader">
-    <div class="skip"> 
-      <button>Skip Preloader</button>
-    </div>
+
+  <!-- Preloader (Optional - uncomment in JS if needed) -->
+  <!-- 
+  <div class="preloader">
+    <div class="skip"><button onclick="skipPreloader()">Skip Preloader</button></div>
     <div class="logo-container">
       <div class="spinner"></div>
-        <h1>THSS INSTITUTE</h1>
-        <p>Loading Experience....</p>
-      </div>
-  </div> -->
-  <nav>
-    <div class="part1">
-      <img src="thss.jpg" alt="THSS LOGO">
-      <p>THSS</p>
+      <h1>THSS INSTITUTE</h1>
+      <p>Loading Experience....</p>
     </div>
-    <div class="part2">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="course.html">Course</a></li>
-        <li><a href="Syllabus.html">Syllabus</a></li>
-        <li><a href="project.html">Project</a></li>
-        <li><a href="newlogin.html" class="login-nav">Login</a></li>
-      </ul>
+  </div> 
+  -->
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <img src="thss.jpg" alt="THSS Logo">
+      <span>THSS</span>
     </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="course.html">Course</a></li>
+      <li><a href="Syllabus.html">Syllabus</a></li>
+      <li><a href="project.html">Project</a></li>
+      <li><a href="newlogin.html" class="login-nav">Login</a></li>
+    </ul>
     <div class="hamburger" onclick="toggleMenu()">
       <span></span>
       <span></span>
       <span></span>
     </div>
   </nav>
-<!-- 
-  <section>
-    <div class="mainpage">
-      <img src="laptop3.jpeg" alt="">
-      <div class="main-content">
-        <h1><b>Choose this institute for best education</b></h1>
-        <h2>
-          <p>Our mission is to provide high-quality computer
-            training at a high standard with an affordable
-            cost, focusing on 'Learning' rather than 'Teaching
-          </p>
-        </h2>
-      </div>
-    </div>
-  </section> -->
- <br>
-  <section class="mission-section">
+
+  <!-- Hero / Mission Section -->
+  <header class="mission-section">
     <div class="mission-overlay">
-      <h1>Choose this institute for best education</h1>
-      <p>Our mission is to provide high-quality computer
-        training at a high standard with an affordable
-        cost, focusing on 'Learning' rather than 'Teaching
-      </p>
+      <h1>Choose This Institute for the Best Education</h1>
+      <p>Our mission is to provide high-quality computer training at an affordable cost, focusing on <strong>'Learning'</strong> rather than <strong>'Teaching'</strong>.</p>
     </div>
+  </header>
 
-  </section>
   <!-- Course Section -->
-  <section>
-    <div class="course">
+  <section class="courses-container">
+    <h2 class="section-title">Our Featured Courses</h2>
+    <div class="course-grid">
       <div class="course-item">
-        <img src="Web-development.png" alt="">
-        <h3><b>Web Development</b></h3>
-        <p>Learn HTML, CSS, JavaScript and modern Frameworks to build responsive websites and web applications</p>
+        <img src="Web-development.png" alt="Web Development Course">
+        <h3>Web Development</h3>
+        <p>Master HTML, CSS, JavaScript, and modern frameworks to build responsive, high-performance websites and web applications.</p>
       </div>
       <div class="course-item">
-        <img src="Data structure and algorithm.png" alt="">
-        <h3><b>Data Structures and Algorithms</b></h3>
-        <p>Learn DSA and crack interviews at Top companies like TCS, Amazon, Google, Microsoft and IBM etc.</p>
-      </div>
-    </div>
-  </section>
-  <!-- PlACEMENT IMAGE -->
-  <section>
-    <div class="placement-head" margin="100px">
-      <div class="placement-1st">
-        <h1>Placement Student image</h1>
-      </div>
-      <div class="placement-image">
-        <div class="image"><img src="#" alt="student image">
-          <h5>Ravi kumar</h5>
-          <h5>Placed at TCS</h5>
-          <div class="social-icons">
-            <a href="https://www.linkedin.com/in/bca-ravi-kumar"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/Ravikumar9153"><i class="fab fa-github"></i></a>
-          </div>
-        </div>
-        <div class="image"><img src="Rahul_kumar.jpeg" alt="student image">
-          <h5>Rahul kumar Rana</h5>
-          <h5>Placed at Deloitte</h5>
-          <div class="social-icons">
-            <a href="#"><i class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-github"></i></a>
-          </div>
-        </div>
-        <div class="image"><img src="Subham_kumar.jpeg" alt="student image">
-          <h5>Subham kumar Ray</h5>
-          <h5>Placed at TCS</h5>
-          <div class="social-icons">
-            <a href="https://www.linkedin.com/in/subham-kumar-ray-706163s7118"><i class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-github"></i></a>
-          </div>
-        </div>
-        <div class="image"><img src="kunal_kumar.jpeg" alt="student image">
-          <h5>Kunal kumar</h5>
-          <h5>Placed at Capagemini</h5>
-          <div class="social-icons">
-            <a href="#"><i class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-github"></i></a>
-          </div>
-        </div>
-        <div class="image"><img src="#" alt="student image">
-          <h5>Rahul kumar</h5>
-          <h5>Placed at TCS</h5>
-          <div class="social-icons">
-            <a href="#"><i class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-github"></i></a>
-          </div>
-        </div>
-        <div class="image"><img src="#" alt="student image">
-          <h5>Vinay kumar</h5>
-          <h5>Placed at TCS</h5>
-          <div class="social-icons">
-            <a href="#"><i class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-github"></i></a>
-          </div>
-        </div>
+        <img src="Data structure and algorithm.png" alt="DSA Course">
+        <h3>Data Structures & Algorithms</h3>
+        <p>Learn core DSA concepts and crack interviews at top tech giants like TCS, Amazon, Google, Microsoft, and IBM.</p>
       </div>
     </div>
   </section>
 
+  <!-- Placement Section -->
+  <section class="placement-section">
+    <div class="placement-head">
+      <h2 class="section-title">Our Placed Students</h2>
+    </div>
+    <div class="placement-image-grid">
+      
+      <div class="image-card">
+        <img src="ravi_kumar.jpeg" alt="Ravi kumar">
+        <h5>Ravi Kumar</h5>
+        <span class="badge">Placed at TCS</span>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/bca-ravi-kumar" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="https://github.com/Ravikumar9153" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
 
-  <footer>
-    <p><b>
-        <h3>TALENT HUNT SOFTWARE SOLUTION</h3>
-      </b></p>
+      <div class="image-card">
+        <img src="Rahul_kumar.jpeg" alt="Rahul kumar Rana">
+        <h5>Rahul Kumar Rana</h5>
+        <span class="badge">Placed at Deloitte</span>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="Subham_kumar.jpeg" alt="Subham kumar Ray">
+        <h5>Subham Kumar Ray</h5>
+        <span class="badge">Placed at TCS</span>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/subham-kumar-ray-706163s7118" target="_blank"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="kunal_kumar.jpeg" alt="Kunal kumar">
+        <h5>Kunal Kumar</h5>
+        <span class="badge">Placed at Capgemini</span>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="thss.jpg" alt="Student Placeholder">
+        <h5>Rahul Kumar</h5>
+        <span class="badge">Placed at TCS</span>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="image-card">
+        <img src="thss.jpg" alt="Student Placeholder">
+        <h5>Vinay Kumar</h5>
+        <span class="badge">Placed at TCS</span>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer-container">
+    <div class="footer-brand">
+      <h3>TALENT HUNT SOFTWARE SOLUTION</h3>
+    </div>
+    <div class="footer-content">
+      <div class="footer-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d898.6175578035843!2d85.3773471480924!3d23.990104429756293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1764240333056!5m2!1sen!2sin"
+          width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="foot-links-group">
+        <div class="foot1">
+          <ul>
+            <li><a href="https://subhamtargetbca.netlify.app/" target="_blank">Notes</a></li>
+            <li><a href="course.html">Courses</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contactuspage.html">Contact Us</a></li>
+            <li><a href="#">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="foot2">
+          <ul>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="https://youtube.com/@talenthuntsoftwaresolution9429?si=0ZjwHCL3yp3_a6bj" target="_blank">YouTube</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">News</a></li>
+            <li><a href="https://library-clone-by-ravi.netlify.app/" target="_blank">Library</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </footer>
-  <div class="footer">
-    <!-- <iframe src="" frameborder="0"></iframe> -->
-    <iframe
-      src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d898.6175578035843!2d85.3773471480924!3d23.990104429756293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1764240333056!5m2!1sen!2sin"
-      width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"></iframe>
-    <div class="foot-content">
-      <div class="foot1">
-        <ul>
-          <li><a href="https://subhamtargetbca.netlify.app/"><b>Notes</b></a></li>
-          <li><a href="course.html"><b>Courses</b></a></li>
-          <li><a href="#"><b>Careers</b></a></li>
-          <li><a href="project.html"><b>Project</b></a></li>
-          <li><a href="contactuspage.html"><b>Contact us</b></a></li>
-          <li><a href="#"><b>Gallery</b></a></li>
-        </ul>
-      </div>
-      <div class="foot2">
-        <ul>
-          <li><a href="#"><b>Blogs</b></a></li>
-          <li><a href="https://youtube.com/@talenthuntsoftwaresolution9429?si=0ZjwHCL3yp3_a6bj"><b>Youtube</b></a></li>
-          <li><a href="#"><b>Facebook</b></a></li>
-          <li><a href="#"><b>Linkdin</b></a></li>
-          <li><a href="#"><b>News</b></a></li>
-          <li><a href="https://library-clone-by-ravi.netlify.app/"><b>Library</b></a></li>
-        </ul>
-      </div>
-    </div>
-  </div>
+
+  <!-- Copyright Strip -->
   <div class="copyright">
-    <div class="site">@Talenthuntsoftwaresolution.com, &copy;All right reserved</div>
-    <div class="content">Designed by <a href="https://ravi-kumarbca.netlify.app/">Ravi Kumar</a>. Distributed by Ravi
-      Kumar</div>
+    <div class="site">&copy; Talenthuntsoftwaresolution.com. All Rights Reserved.</div>
+    <div class="content">Designed & Distributed by <a href="https://ravi-kumarbca.netlify.app/" target="_blank">Ravi Kumar</a></div>
   </div>
 
-  <script src="script.js">
-  </script>
+  <!-- Script File -->
+  <script src="script.js"></script>
 </body>
 </html>
